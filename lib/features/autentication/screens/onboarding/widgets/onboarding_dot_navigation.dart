@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
-import 'package:t_store/features/autentication/controllers.onboarding/onboarding_controller.dart';
-import 'package:t_store/utils/constants/colors.dart';
-import 'package:t_store/utils/constants/sizes.dart';
-import 'package:t_store/utils/device/device_utility.dart';
-import 'package:t_store/utils/helpers/helper_functions.dart';
+import 'package:T_store_app/features/autentication/controllers.onboarding/onboarding_controller.dart';
+import 'package:T_store_app/utils/constants/colors.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
+import 'package:T_store_app/utils/device/device_utility.dart';
+import 'package:T_store_app/utils/helpers/helper_functions.dart';
 
 class OnboardingDotNavigation extends StatelessWidget {
   const OnboardingDotNavigation({

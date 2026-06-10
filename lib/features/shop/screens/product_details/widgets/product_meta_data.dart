@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/common/widgets/custom_shapes/containers/rounded_container.dart';
-import 'package:t_store/common/widgets/images/circular_image.dart';
-import 'package:t_store/common/widgets/texts/brand_text_verify_icon.dart';
-import 'package:t_store/common/widgets/texts/product_price_text.dart';
-import 'package:t_store/common/widgets/texts/product_title_text.dart';
-import 'package:t_store/utils/constants/colors.dart';
-import 'package:t_store/utils/constants/enums.dart';
-import 'package:t_store/utils/constants/image_strings.dart';
-import 'package:t_store/utils/constants/sizes.dart';
-import 'package:t_store/utils/helpers/helper_functions.dart';
+import 'package:T_store_app/common/widgets/custom_shapes/containers/rounded_container.dart';
+import 'package:T_store_app/common/widgets/images/circular_image.dart';
+import 'package:T_store_app/common/widgets/texts/brand_title_with_verify_icon.dart';
+import 'package:T_store_app/common/widgets/texts/product_price_text.dart';
+import 'package:T_store_app/common/widgets/texts/product_title_text.dart';
+import 'package:T_store_app/utils/constants/colors.dart';
+import 'package:T_store_app/utils/constants/enums.dart';
+import 'package:T_store_app/utils/constants/image_strings.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
+import 'package:T_store_app/utils/helpers/helper_functions.dart';
 
 class TProductMetaData extends StatelessWidget {
   const TProductMetaData({
@@ -90,7 +90,7 @@ class TProductMetaData extends StatelessWidget {
               height: 32,
               overlayColor: darkMode ? TColors.white : TColors.black,
               ),
-            const TBrandTextVerifyIcon(titleText: "Nike", brandTextSize: TextSizes.medium,),
+            const TBrandTitlewithVerifyIcon(titleText: "Nike", brandTextSize: TextSizes.medium,),
           ],
         )
       ],

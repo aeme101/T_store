@@ -1,12 +1,13 @@
+import 'package:T_store_app/common/widgets/custom_shapes/containers/rounded_container.dart';
+import 'package:T_store_app/common/widgets/images/circular_image.dart';
+import 'package:T_store_app/common/widgets/texts/brand_title_with_verify_icon.dart';
+import 'package:T_store_app/utils/constants/colors.dart';
+import 'package:T_store_app/utils/constants/enums.dart';
+import 'package:T_store_app/utils/constants/image_strings.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
+import 'package:T_store_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
-import 'package:t_store/common/widgets/custom_shapes/containers/rounded_container.dart';
-import 'package:t_store/common/widgets/images/circular_image.dart';
-import 'package:t_store/common/widgets/texts/brand_text_verify_icon.dart';
-import 'package:t_store/utils/constants/colors.dart';
-import 'package:t_store/utils/constants/enums.dart';
-import 'package:t_store/utils/constants/image_strings.dart';
-import 'package:t_store/utils/constants/sizes.dart';
-import 'package:t_store/utils/helpers/helper_functions.dart';
+
 
 class TBrandCard extends StatelessWidget {
   const TBrandCard({
@@ -19,6 +20,7 @@ class TBrandCard extends StatelessWidget {
   final void Function()? onTap;
   @override
   Widget build(BuildContext context) {
+    final isdark = THelperFunctions.isDarkMode(context);
     return GestureDetector(
      onTap: onTap,
      child: TRoundedContainer(
@@ -34,7 +36,7 @@ class TBrandCard extends StatelessWidget {
                isNetworkImage: false, 
                image: TImages.clothIcon,
                backgroundColor: Colors.transparent,
-               overlayColor: THelperFunctions.isDarkMode(context) ? TColors.white : TColors.black,
+               overlayColor: isdark? TColors.white : TColors.black,
              ),
            ),
            const SizedBox(width: TSizes.spaceBtwItems / 2,),
@@ -45,7 +47,7 @@ class TBrandCard extends StatelessWidget {
                mainAxisSize: MainAxisSize.min,
                crossAxisAlignment: CrossAxisAlignment.start,
                children: [
-                  TBrandTextVerifyIcon(titleText: 'Nike', brandTextSize: TextSizes.large,),
+                  TBrandTitlewithVerifyIcon(titleText: 'Nike', brandTextSize: TextSizes.large,),
                   Text("256 products in stock right now", overflow: TextOverflow.ellipsis, style: Theme.of(context).textTheme.labelMedium,),
                   
                ],

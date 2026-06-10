@@ -1,15 +1,17 @@
+import 'package:T_store_app/features/personalization/screens/profile/profile.dart';
+import 'package:T_store_app/features/shop/screens/order/order.dart';
+import 'package:T_store_app/utils/constants/colors.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/common/widgets/appbar/appbar.dart';
-import 'package:t_store/common/widgets/custom_shapes/containers/primary_header_container.dart';
-import 'package:t_store/common/widgets/list_tiles/setings_menu_tile.dart';
-import 'package:t_store/common/widgets/list_tiles/user_profile_tile.dart';
-import 'package:t_store/common/widgets/texts/section_heading.dart';
-import 'package:t_store/features/personalization/screens/address/address.dart';
-import 'package:t_store/features/personalization/screens/profile/profile.dart';
-import 'package:t_store/utils/constants/colors.dart';
-import 'package:t_store/utils/constants/sizes.dart';
+import 'package:T_store_app/common/widgets/appbar/appbar.dart';
+import 'package:T_store_app/common/widgets/custom_shapes/containers/primary_header_container.dart';
+import 'package:T_store_app/common/widgets/list_tiles/setings_menu_tile.dart';
+import 'package:T_store_app/common/widgets/list_tiles/user_profile_tile.dart';
+import 'package:T_store_app/common/widgets/texts/section_heading.dart';
+import 'package:T_store_app/features/personalization/screens/address/address.dart';
+
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
@@ -47,7 +49,7 @@ class SettingsScreen extends StatelessWidget {
               child: Column(
                 children: [
                   // Account settings
-                  TSectionHeader(
+                 TSectionHeading(
                     title: "Account Settings",
                     showActionButton: false,
                   ),
@@ -68,6 +70,7 @@ class SettingsScreen extends StatelessWidget {
                     icon: Iconsax.bag_tick,
                     title: "My Orders",
                     subtitle: "In-progress and completed orders",
+                    onTap: () => Get.to(()=> OrderScreen()),
                   ),
                   TSetingsMenuTile(
                     icon: Iconsax.bank,
@@ -94,7 +97,7 @@ class SettingsScreen extends StatelessWidget {
                   const SizedBox(
                     height: TSizes.spaceBtwSections,
                   ),
-                  TSectionHeader(
+                  TSectionHeading(
                     title: "App Settings",
                     showActionButton: false,
                   ),

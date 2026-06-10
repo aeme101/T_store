@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/utils/constants/sizes.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
 
 class TRatingsAndShare extends StatelessWidget {
   const TRatingsAndShare({

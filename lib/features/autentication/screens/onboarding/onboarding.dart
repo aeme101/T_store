@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:t_store/features/autentication/controllers.onboarding/onboarding_controller.dart';
-import 'package:t_store/features/autentication/screens/onboarding/widgets/onboarding_dot_navigation.dart';
-import 'package:t_store/features/autentication/screens/onboarding/widgets/onboarding_next_btn.dart';
-import 'package:t_store/features/autentication/screens/onboarding/widgets/onboarding_page.dart';
-import 'package:t_store/features/autentication/screens/onboarding/widgets/onboarding_skip.dart';
-import 'package:t_store/utils/constants/image_strings.dart';
-import 'package:t_store/utils/constants/text_strings.dart';
+import 'package:T_store_app/features/autentication/controllers.onboarding/onboarding_controller.dart';
+import 'package:T_store_app/features/autentication/screens/onboarding/widgets/onboarding_dot_navigation.dart';
+import 'package:T_store_app/features/autentication/screens/onboarding/widgets/onboarding_next_btn.dart';
+import 'package:T_store_app/features/autentication/screens/onboarding/widgets/onboarding_page.dart';
+import 'package:T_store_app/features/autentication/screens/onboarding/widgets/onboarding_skip.dart';
+import 'package:T_store_app/utils/constants/image_strings.dart';
+import 'package:T_store_app/utils/constants/text_strings.dart';
 
 class OnboardingScreen extends StatelessWidget {
   const OnboardingScreen({super.key});

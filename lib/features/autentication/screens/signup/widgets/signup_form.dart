@@ -1,10 +1,10 @@
+import 'package:T_store_app/features/autentication/screens/signup/widgets/terms_conditions_checkbox.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/features/autentication/screens/signup/widgets/terms_conditions_checkbox.dart';
-import 'package:t_store/features/autentication/screens/signup/widgets/verify_email.dart';
-import 'package:t_store/utils/constants/sizes.dart';
-import 'package:t_store/utils/constants/text_strings.dart';
+import 'package:T_store_app/features/autentication/screens/signup/widgets/verify_email.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
+import 'package:T_store_app/utils/constants/text_strings.dart';
 
 class TSignupForm extends StatelessWidget {
   const TSignupForm({

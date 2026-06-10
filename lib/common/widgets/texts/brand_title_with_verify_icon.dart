@@ -1,12 +1,12 @@
+import 'package:T_store_app/common/widgets/texts/brand_title_text.dart';
+import 'package:T_store_app/utils/constants/colors.dart';
+import 'package:T_store_app/utils/constants/enums.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
 import 'package:flutter/material.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/common/widgets/texts/brand_title_text.dart';
-import 'package:t_store/utils/constants/colors.dart';
-import 'package:t_store/utils/constants/enums.dart';
-import 'package:t_store/utils/constants/sizes.dart';
 
-class TBrandTextVerifyIcon extends StatelessWidget {
-  const TBrandTextVerifyIcon({
+class TBrandTitlewithVerifyIcon extends StatelessWidget {
+  const TBrandTitlewithVerifyIcon({
     super.key,
     this.textColor,
     this.maxLines = 1,
@@ -30,7 +30,8 @@ class TBrandTextVerifyIcon extends StatelessWidget {
       children: [
         Flexible(
           child: TBrandTitleText(
-            title: titleText, 
+            title: titleText,
+            color: textColor, 
             maxLines: maxLines,
             textAlign: textAlign,
             brandTextSize: brandTextSize

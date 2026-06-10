@@ -1,10 +1,10 @@
+import 'package:T_store_app/common/styles/spacing_styles.dart';
+import 'package:T_store_app/features/autentication/screens/login/login.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
+import 'package:T_store_app/utils/constants/text_strings.dart';
+import 'package:T_store_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:t_store/common/styles/spacing_styles.dart';
-import 'package:t_store/features/autentication/screens/login/login.dart';
-import 'package:t_store/utils/constants/sizes.dart';
-import 'package:t_store/utils/constants/text_strings.dart';
-import 'package:t_store/utils/helpers/helper_functions.dart';
 
 class SuccessScreen extends StatelessWidget {
   const SuccessScreen({super.key, this.image, this.title, this.subtitle, required this.onPressed});

@@ -1,9 +1,9 @@
+import 'package:T_store_app/common/widgets/custom_shapes/containers/rounded_container.dart';
+import 'package:T_store_app/common/widgets/brands/brands_card.dart';
+import 'package:T_store_app/utils/constants/colors.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
+import 'package:T_store_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
-import 'package:t_store/common/widgets/custom_shapes/containers/rounded_container.dart';
-import 'package:t_store/common/widgets/products_cart_brands/brands/brands_card.dart';
-import 'package:t_store/utils/constants/colors.dart';
-import 'package:t_store/utils/constants/sizes.dart';
-import 'package:t_store/utils/helpers/helper_functions.dart';
 
 class TBrandShowcase extends StatelessWidget {
   const TBrandShowcase({

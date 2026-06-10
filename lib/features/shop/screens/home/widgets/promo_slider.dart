@@ -2,11 +2,11 @@
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:t_store/common/widgets/custom_shapes/containers/circular_containers.dart';
-import 'package:t_store/common/widgets/images/rounded_images.dart';
-import 'package:t_store/features/shop/controllers/home_controller.dart';
-import 'package:t_store/utils/constants/colors.dart';
-import 'package:t_store/utils/constants/sizes.dart';
+import 'package:T_store_app/common/widgets/custom_shapes/containers/circular_containers.dart';
+import 'package:T_store_app/common/widgets/images/rounded_images.dart';
+import 'package:T_store_app/features/shop/controllers/home_controller.dart';
+import 'package:T_store_app/utils/constants/colors.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
 
 class TPromoSlider extends StatelessWidget {
   const TPromoSlider({

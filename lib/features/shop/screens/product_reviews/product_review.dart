@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/common/widgets/appbar/appbar.dart';
-import 'package:t_store/common/widgets/products_cart_brands/rating/rating_indicator.dart';
-import 'package:t_store/features/shop/screens/product_reviews/widgets/overall_product_rating.dart';
-import 'package:t_store/features/shop/screens/product_reviews/widgets/user_review_card.dart';
-import 'package:t_store/utils/constants/sizes.dart';
+import 'package:T_store_app/common/widgets/appbar/appbar.dart';
+import 'package:T_store_app/common/widgets/products/rating/rating_indicator.dart';
+import 'package:T_store_app/features/shop/screens/product_reviews/widgets/overall_product_rating.dart';
+import 'package:T_store_app/features/shop/screens/product_reviews/widgets/user_review_card.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
 
 
 class ProductReviewsScreen extends StatelessWidget {

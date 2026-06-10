@@ -1,8 +1,8 @@
 
+import 'package:T_store_app/utils/constants/colors.dart';
+import 'package:T_store_app/utils/constants/image_strings.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
 import 'package:flutter/material.dart';
-import 'package:t_store/utils/constants/colors.dart';
-import 'package:t_store/utils/constants/image_strings.dart';
-import 'package:t_store/utils/constants/sizes.dart';
 
 class TSocialsBtn extends StatelessWidget {
   const TSocialsBtn({

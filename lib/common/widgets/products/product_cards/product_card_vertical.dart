@@ -1,18 +1,19 @@
+import 'package:T_store_app/common/styles/shadows.dart';
+import 'package:T_store_app/common/widgets/custom_shapes/containers/rounded_container.dart';
+import 'package:T_store_app/common/widgets/icon/circular_icon.dart';
+import 'package:T_store_app/common/widgets/images/rounded_images.dart';
+import 'package:T_store_app/common/widgets/texts/brand_title_with_verify_icon.dart';
+import 'package:T_store_app/common/widgets/texts/product_price_text.dart';
+import 'package:T_store_app/common/widgets/texts/product_title_text.dart';
+import 'package:T_store_app/features/shop/screens/product_details/product_detail.dart';
+import 'package:T_store_app/utils/constants/colors.dart';
+import 'package:T_store_app/utils/constants/image_strings.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
+import 'package:T_store_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/common/styles/shadows.dart';
-import 'package:t_store/common/widgets/custom_shapes/containers/rounded_container.dart';
-import 'package:t_store/common/widgets/icon/circular_icon.dart';
-import 'package:t_store/common/widgets/images/rounded_images.dart';
-import 'package:t_store/common/widgets/texts/brand_text_verify_icon.dart';
-import 'package:t_store/common/widgets/texts/product_price_text.dart';
-import 'package:t_store/common/widgets/texts/product_title_text.dart';
-import 'package:t_store/features/shop/screens/product_details/product_detail.dart';
-import 'package:t_store/utils/constants/colors.dart';
-import 'package:t_store/utils/constants/image_strings.dart';
-import 'package:t_store/utils/constants/sizes.dart';
-import 'package:t_store/utils/helpers/helper_functions.dart';
+
 
 class TProductCardVertical extends StatelessWidget {
   const TProductCardVertical({super.key});
@@ -86,7 +87,7 @@ class TProductCardVertical extends StatelessWidget {
                     SizedBox(
                       height: TSizes.spaceBtwItems / 2,
                     ),
-                    TBrandTextVerifyIcon(titleText: 'Nike',),
+                    TBrandTitlewithVerifyIcon(titleText: 'Nike',),
                   ],
                 )),
             Spacer(),
@@ -100,6 +101,8 @@ class TProductCardVertical extends StatelessWidget {
                     isLarge: true,
                   ),
                 ),
+                
+                /// Add to cart Button
                 Container(
                   decoration: BoxDecoration(
                       color: TColors.black,

@@ -1,7 +1,7 @@
+import 'package:T_store_app/utils/constants/colors.dart';
+import 'package:T_store_app/utils/device/device_utility.dart';
+import 'package:T_store_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
-import 'package:t_store/utils/constants/colors.dart';
-import 'package:t_store/utils/device/device_utility.dart';
-import 'package:t_store/utils/helpers/helper_functions.dart';
 
 class TTabBar extends StatelessWidget implements PreferredSizeWidget{
   const TTabBar({super.key, required this.tabs});

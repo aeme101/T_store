@@ -1,11 +1,11 @@
+import 'package:T_store_app/features/autentication/screens/password_config/forgot_password.dart';
+import 'package:T_store_app/features/autentication/screens/signup/signup.dart';
+import 'package:T_store_app/navigation_menu.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
+import 'package:T_store_app/utils/constants/text_strings.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/features/autentication/screens/password_config/forgot_password.dart';
-import 'package:t_store/features/autentication/screens/signup/signup.dart';
-import 'package:t_store/navigation_menu.dart';
-import 'package:t_store/utils/constants/sizes.dart';
-import 'package:t_store/utils/constants/text_strings.dart';
 
 class LoginForm extends StatelessWidget {
   const LoginForm({

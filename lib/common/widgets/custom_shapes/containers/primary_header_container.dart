@@ -1,7 +1,7 @@
+import 'package:T_store_app/common/widgets/custom_shapes/containers/circular_containers.dart';
+import 'package:T_store_app/common/widgets/custom_shapes/curved_edges/curved_edges_widget.dart';
+import 'package:T_store_app/utils/constants/colors.dart';
 import 'package:flutter/material.dart';
-import 'package:t_store/common/widgets/custom_shapes/containers/circular_containers.dart';
-import 'package:t_store/common/widgets/custom_shapes/curved_edges/curved_edges_widget.dart';
-import 'package:t_store/utils/constants/colors.dart';
 
 class TPrimaryHeaderContainer extends StatelessWidget {
   const TPrimaryHeaderContainer({super.key, required this.child});

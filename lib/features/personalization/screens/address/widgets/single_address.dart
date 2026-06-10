@@ -1,9 +1,10 @@
+import 'package:T_store_app/common/widgets/custom_shapes/containers/rounded_container.dart';
+import 'package:T_store_app/utils/constants/colors.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
+import 'package:T_store_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/common/widgets/custom_shapes/containers/rounded_container.dart';
-import 'package:t_store/utils/constants/colors.dart';
-import 'package:t_store/utils/constants/sizes.dart';
-import 'package:t_store/utils/helpers/helper_functions.dart';
+
 
 class TSingleAddress extends StatelessWidget {
   const TSingleAddress({super.key, required this.selectedAddress});
@@ -40,7 +41,7 @@ class TSingleAddress extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                  Text(
-                  'TemmyD-Stack', 
+                  'Go_Aeme', 
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: Theme.of(context).textTheme.titleLarge
@@ -48,7 +49,7 @@ class TSingleAddress extends StatelessWidget {
                   ),
                   const SizedBox(height: TSizes.sm / 2,),
                    const Text(
-                  '(+234) 706 172 0130', 
+                  '(+234) 916 516 3050', 
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   

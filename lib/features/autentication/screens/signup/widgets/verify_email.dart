@@ -1,12 +1,13 @@
+import 'package:T_store_app/common/widgets/success_screen/success_screen.dart';
+import 'package:T_store_app/features/autentication/screens/login/login.dart';
+import 'package:T_store_app/utils/constants/image_strings.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
+import 'package:T_store_app/utils/constants/text_strings.dart';
+import 'package:T_store_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:t_store/common/widgets/success_screen/success_screen.dart';
-import 'package:t_store/features/autentication/screens/login/login.dart';
-import 'package:t_store/utils/constants/image_strings.dart';
-import 'package:t_store/utils/constants/sizes.dart';
-import 'package:t_store/utils/constants/text_strings.dart';
-import 'package:t_store/utils/helpers/helper_functions.dart';
+
 
 class VerifyEmail extends StatelessWidget {
   const VerifyEmail({super.key});
@@ -35,7 +36,7 @@ class VerifyEmail extends StatelessWidget {
               // Title and subtitle
               Text(TTexts.confirmEmail, style: Theme.of(context).textTheme.headlineMedium, textAlign: TextAlign.center,),
               const SizedBox(height: TSizes.spaceBtwItems,),
-              Text('esthertemidayo82@gmail.com', style: Theme.of(context).textTheme.labelLarge, textAlign: TextAlign.center,),
+              Text('afolayaneniolamary@gmail.com', style: Theme.of(context).textTheme.labelLarge, textAlign: TextAlign.center,),
                const SizedBox(height: TSizes.spaceBtwItems,),
               Text(TTexts.confirmEmailSubTitle, style: Theme.of(context).textTheme.labelMedium, textAlign: TextAlign.center,),
                const SizedBox(height: TSizes.spaceBtwSections,),

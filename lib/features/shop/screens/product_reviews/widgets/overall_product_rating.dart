@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/features/shop/screens/product_reviews/widgets/rating_progress_indicator.dart';
+import 'package:T_store_app/features/shop/screens/product_reviews/widgets/rating_progress_indicator.dart';
 
 class TOverallProductRating extends StatelessWidget {
   const TOverallProductRating({

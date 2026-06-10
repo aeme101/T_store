@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/common/widgets/chips/choice_chip.dart';
-import 'package:t_store/common/widgets/custom_shapes/containers/rounded_container.dart';
-import 'package:t_store/common/widgets/texts/product_price_text.dart';
-import 'package:t_store/common/widgets/texts/product_title_text.dart';
-import 'package:t_store/common/widgets/texts/section_heading.dart';
-import 'package:t_store/utils/constants/colors.dart';
-import 'package:t_store/utils/constants/sizes.dart';
-import 'package:t_store/utils/helpers/helper_functions.dart';
+import 'package:T_store_app/common/widgets/chips/choice_chip.dart';
+import 'package:T_store_app/common/widgets/custom_shapes/containers/rounded_container.dart';
+import 'package:T_store_app/common/widgets/texts/product_price_text.dart';
+import 'package:T_store_app/common/widgets/texts/product_title_text.dart';
+import 'package:T_store_app/common/widgets/texts/section_heading.dart';
+import 'package:T_store_app/utils/constants/colors.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
+import 'package:T_store_app/utils/helpers/helper_functions.dart';
 
 class TProductAttributes extends StatelessWidget {
   const TProductAttributes({super.key});
@@ -27,7 +27,7 @@ class TProductAttributes extends StatelessWidget {
               // title, price and stock status
               Row(
                 children: [
-                  const TSectionHeader(
+                  const TSectionHeading(
                     title: 'Variation',
                     showActionButton: false,
                   ),
@@ -105,7 +105,7 @@ class TProductAttributes extends StatelessWidget {
         Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const TSectionHeader(title: 'Colors', showActionButton: false,),
+            const TSectionHeading(title: 'Colors', showActionButton: false,),
             const SizedBox(
               height: TSizes.spaceBtwItems / 2,
             ),
@@ -124,7 +124,7 @@ class TProductAttributes extends StatelessWidget {
         Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const TSectionHeader(title: 'Size' , showActionButton: false,),
+            const TSectionHeading(title: 'Size' , showActionButton: false,),
             const SizedBox(
               height: TSizes.spaceBtwItems / 2,
             ),

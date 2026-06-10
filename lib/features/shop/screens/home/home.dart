@@ -1,15 +1,17 @@
+import 'package:T_store_app/features/shop/screens/all_products/all_products.dart';
 import 'package:flutter/material.dart';
-import 'package:t_store/common/widgets/custom_shapes/containers/primary_header_container.dart';
-import 'package:t_store/common/widgets/custom_shapes/containers/search_container.dart';
-import 'package:t_store/common/widgets/layouts/grid_layout.dart';
-import 'package:t_store/common/widgets/products_cart_brands/product_cards/product_card_vertical.dart';
-import 'package:t_store/common/widgets/texts/section_heading.dart';
-import 'package:t_store/features/shop/screens/home/widgets/home_appbar.dart';
-import 'package:t_store/features/shop/screens/home/widgets/home_categories.dart';
-import 'package:t_store/features/shop/screens/home/widgets/promo_slider.dart';
-import 'package:t_store/utils/constants/colors.dart';
-import 'package:t_store/utils/constants/image_strings.dart';
-import 'package:t_store/utils/constants/sizes.dart';
+import 'package:T_store_app/common/widgets/custom_shapes/containers/primary_header_container.dart';
+import 'package:T_store_app/common/widgets/custom_shapes/containers/search_container.dart';
+import 'package:T_store_app/common/widgets/layouts/grid_layout.dart';
+import 'package:T_store_app/common/widgets/products/product_cards/product_card_vertical.dart';
+import 'package:T_store_app/common/widgets/texts/section_heading.dart';
+import 'package:T_store_app/features/shop/screens/home/widgets/home_appbar.dart';
+import 'package:T_store_app/features/shop/screens/home/widgets/home_categories.dart';
+import 'package:T_store_app/features/shop/screens/home/widgets/promo_slider.dart';
+import 'package:T_store_app/utils/constants/colors.dart';
+import 'package:T_store_app/utils/constants/image_strings.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
+import 'package:get/get.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -40,7 +42,7 @@ class HomeScreen extends StatelessWidget {
                       children: [
 
                         // heading
-                        TSectionHeader(title: "Popular Categories", showActionButton: false, textColor: TColors.white,),
+                        TSectionHeading(title: "Popular Categories", showActionButton: false, textColor: TColors.white,),
                         const SizedBox(height: TSizes.spaceBtwItems,),
 
                         // categories list
@@ -66,7 +68,7 @@ class HomeScreen extends StatelessWidget {
                   SizedBox(height: TSizes.spaceBtwSections,),
 
                   // Header
-                  TSectionHeader(title: "Popular Products", onPressed: (){},),
+                   TSectionHeading(title: "Popular Products", onPressed: ()=>Get.to(()=> AllProducts()),),
                   const SizedBox(height: TSizes.spaceBtwItems,),
                  
 

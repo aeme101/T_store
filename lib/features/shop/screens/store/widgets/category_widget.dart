@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/common/widgets/layouts/grid_layout.dart';
-import 'package:t_store/common/widgets/products_cart_brands/brands/brand_showcase.dart';
-import 'package:t_store/common/widgets/products_cart_brands/product_cards/product_card_vertical.dart';
-import 'package:t_store/common/widgets/texts/section_heading.dart';
-import 'package:t_store/utils/constants/image_strings.dart';
-import 'package:t_store/utils/constants/sizes.dart';
+import 'package:T_store_app/common/widgets/layouts/grid_layout.dart';
+import 'package:T_store_app/common/widgets/brands/brand_showcase.dart';
+import 'package:T_store_app/common/widgets/products/product_cards/product_card_vertical.dart';
+import 'package:T_store_app/common/widgets/texts/section_heading.dart';
+import 'package:T_store_app/utils/constants/image_strings.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
 
 class TCategoryWidget extends StatelessWidget {
   const TCategoryWidget({
@@ -30,7 +30,7 @@ class TCategoryWidget extends StatelessWidget {
             ],),
       
             // Products
-            TSectionHeader(title: "You might like", onPressed: () {},),
+            TSectionHeading(title: "You might like", onPressed: () {},),
             const SizedBox(height: TSizes.spaceBtwItems,),
       
             TGridLayout(

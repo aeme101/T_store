@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/common/widgets/appbar/appbar.dart';
-import 'package:t_store/common/widgets/images/circular_image.dart';
-import 'package:t_store/common/widgets/texts/section_heading.dart';
-import 'package:t_store/features/personalization/screens/profile/widgets/profile_menu.dart';
-import 'package:t_store/utils/constants/image_strings.dart';
-import 'package:t_store/utils/constants/sizes.dart';
+import 'package:T_store_app/common/widgets/appbar/appbar.dart';
+import 'package:T_store_app/common/widgets/images/circular_image.dart';
+import 'package:T_store_app/common/widgets/texts/section_heading.dart';
+import 'package:T_store_app/features/personalization/screens/profile/widgets/profile_menu.dart';
+import 'package:T_store_app/utils/constants/image_strings.dart';
+import 'package:T_store_app/utils/constants/sizes.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -27,7 +27,7 @@ class ProfileScreen extends StatelessWidget {
                 width: double.infinity,
                 child: Column(
                   children: [
-                    const TCircularImage(image: TImages.user, width: 80, height: 80),
+                    TCircularImage(image: TImages.user, width: 80, height: 80),
                     TextButton(onPressed: (){}, child: const Text("Change profile picture")),
                   ],
                 ),
@@ -39,10 +39,10 @@ class ProfileScreen extends StatelessWidget {
               const SizedBox(height: TSizes.spaceBtwItems),
 
 
-              const TSectionHeader(title: "Profile Information", showActionButton: false,),
+              const TSectionHeading(title: "Profile Information", showActionButton: false,),
               const SizedBox(height: TSizes.spaceBtwItems),
-              TProfileMenu(onPressed: () {  }, title: 'Name', value: 'TemmyD-stack',),
-              TProfileMenu(onPressed: () {  }, title: 'Username', value: 'temmy_the_dayo',),
+              TProfileMenu(onPressed: () {  }, title: 'Name', value: 'Go_Aeme',),
+              TProfileMenu(onPressed: () {  }, title: 'Username', value: 'aeme101',),
 
               // Heading Personal Info
               const SizedBox(height: TSizes.spaceBtwItems / 2,),
@@ -50,16 +50,16 @@ class ProfileScreen extends StatelessWidget {
               const SizedBox(height: TSizes.spaceBtwItems),
 
 
-              const TSectionHeader(title: 'Personal Information', showActionButton: false,),
+              const TSectionHeading(title: 'Personal Information', showActionButton: false,),
               const SizedBox(height: TSizes.spaceBtwItems),
 
 
 
-              TProfileMenu(onPressed: () {  }, title: 'User ID', value: '45689',),
-              TProfileMenu(onPressed: () {  }, title: 'Email', value: 'temi.dire.dayo.1@gmail.com',),
-              TProfileMenu(onPressed: () {  }, title: 'Phone Number', value: '+234 706 172 0130',),
+              TProfileMenu(onPressed: () {  }, title: 'User ID', value: '43298',),
+              TProfileMenu(onPressed: () {  }, title: 'Email', value: 'afolayaneniolamary@gmail.com',),
+              TProfileMenu(onPressed: () {  }, title: 'Phone Number', value: '+234 916 516 3050',),
               TProfileMenu(onPressed: () {  }, title: 'Gender', value: 'Female',),
-              TProfileMenu(onPressed: () {  }, title: 'DAte of Birth', value: '17 April, 1980',),
+              TProfileMenu(onPressed: () {  }, title: 'Date of Birth', value: '10 October, 1999',),
 
               const Divider(),
               const SizedBox(height: TSizes.spaceBtwItems),
